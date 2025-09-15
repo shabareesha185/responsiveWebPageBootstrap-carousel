@@ -1,0 +1,54 @@
+html {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(135deg, #1a2a80, #3b38a0);
+}
+
+.carousel {
+  height: 30vh;
+  margin: 20px 0 0 0;
+}
+
+.carousel img {
+  object-fit: contain;
+  margin: auto;
+  height: 30vh;
+}
+
+.cards-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 20px 5px;
+  gap: 20px;
+  margin: 20px 100px;
+}
+
+.container footer {
+  margin: 0;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Footer */
+
+.footer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  background-color: #1a1a1a;
+}
+
+.footer p{
+  margin: 0;
+  padding: 15px;
+  color: white;
+}
